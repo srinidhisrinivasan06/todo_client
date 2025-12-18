@@ -1,0 +1,28 @@
+.todolist{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+ 
+}
+.box{
+
+    display: flex;
+    justify-content: center;
+    gap:10px;
+
+}
+.button{
+    width:100px;
+    
+}
+.list-item{
+    width:900px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+.list-item li{
+    padding-left:25px;;
+}
