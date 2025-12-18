@@ -22,7 +22,7 @@ const TodoList = () => {
 //create post 
 const postTodo=async()=>{
     try{
-        await axios.post("http://localhost:5000/csbs/addtodo",{todo})
+        await axios.post("https://todo-server-ec2-90cm.onrender.com/csbs/addtodo",{todo})
         /*.then((response)=>
         {
             console.log(response.data);
@@ -41,7 +41,7 @@ const postTodo=async()=>{
 }
 //read get
 const getTodo=async()=>{
-    await axios.get('http://localhost:5000/csbs/gettodo')
+    await axios.get('https://todo-server-ec2-90cm.onrender.com/csbs/gettodo')
     .then((response)=>{
         setTodoArray(response.data)
     })
